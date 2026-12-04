@@ -1,7 +1,8 @@
 # Fisher Pose VR
 
 在 PCVR 里用双手直接抓住木偶的关节摆姿势，摆完一键导出 —— 结果直接喂给
-**ComfyUI-Fisher-Pose**，或者当 Qwen-Image 之类的姿势参考。
+**[ComfyUI-Fisher-Pose](https://github.com/Work-Fisher/ComfyUI-Fisher-Pose)**，
+或者当 Qwen-Image 之类的姿势参考。
 
 引擎是 **Godot 4.4 + 内置 OpenXR**，没有第三方插件，没有外部模型依赖，
 开箱就是一个程序化生成的木质人偶。
@@ -230,6 +231,14 @@ python tools/verify_pose.py output/VR_xxx.json
 
 ---
 
+## 相关项目
+
+- **[Work-Fisher/ComfyUI-Fisher-Pose](https://github.com/Work-Fisher/ComfyUI-Fisher-Pose)** ——
+  本项目的导出格式就是照着它做的：`VR_*.json` 是它能直接加载的「我的姿势」存档，
+  `VR_*_image2.png` 是它的 image2 输入。没有这个插件，这个项目就只是半个工具。
+
+---
+
 ## 许可
 
-尚未指定开源许可证。如果你要使用 / 修改 / 分发，请先开 issue 联系作者。
+[Apache License 2.0](LICENSE) © 2026 Natsuki3462
