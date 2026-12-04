@@ -1,0 +1,1124 @@
+[gd_scene load_steps=88 format=3]
+
+[ext_resource type="Script" path="res://scripts/grab/grab_handle.gd" id="1_5fipv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dj84x"]
+albedo_color = Color(0.862, 0.7, 0.47, 1)
+roughness = 0.66
+rim_enabled = true
+rim = 0.35
+rim_tint = 0.45
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_a3kic"]
+radius = 0.05
+height = 0.12
+radial_segments = 16
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ubf37"]
+albedo_color = Color(0.372, 0.238, 0.14, 1)
+roughness = 0.5
+rim_enabled = true
+rim = 0.25
+rim_tint = 0.45
+
+[sub_resource type="SphereMesh" id="SphereMesh_hkl4n"]
+radius = 0.075
+height = 0.15
+radial_segments = 18
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sxyqg"]
+albedo_color = Color(0.72, 0.575, 0.3, 1)
+metallic = 0.85
+roughness = 0.34
+rim_enabled = true
+rim = 0.15
+rim_tint = 0.45
+
+[sub_resource type="TorusMesh" id="TorusMesh_k0igy"]
+inner_radius = 0.069
+outer_radius = 0.0885
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_leg83"]
+radius = 0.062
+height = 0.18
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_o2hjc"]
+radius = 0.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qo1i4"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_ohwhe"]
+radius = 0.132
+height = 0.264
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_h7u8s"]
+radius = 0.07
+height = 0.2
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_gtc4i"]
+radius = 0.07
+height = 0.14
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_tx3tq"]
+inner_radius = 0.0644
+outer_radius = 0.0826
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_utn5a"]
+radius = 0.11
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_daek1"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_2yyms"]
+radius = 0.1452
+height = 0.2904
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_hoxqc"]
+radius = 0.03
+height = 0.1
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_6tmaj"]
+radius = 0.05
+height = 0.1
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_d701v"]
+inner_radius = 0.046
+outer_radius = 0.059
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereMesh" id="SphereMesh_fisbh"]
+radius = 0.094
+height = 0.188
+radial_segments = 24
+rings = 14
+
+[sub_resource type="TorusMesh" id="TorusMesh_llfug"]
+inner_radius = 0.028
+outer_radius = 0.04
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rb0b3"]
+radius = 0.105
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4royj"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_i3sp6"]
+radius = 0.1386
+height = 0.2772
+radial_segments = 18
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wkahc"]
+albedo_color = Color(0.876, 0.694, 0.442, 1)
+roughness = 0.66
+rim_enabled = true
+rim = 0.35
+rim_tint = 0.45
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qbrw3"]
+radius = 0.038
+height = 0.121655
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_3ldgb"]
+radius = 0.045
+height = 0.09
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_wdrxi"]
+inner_radius = 0.0414
+outer_radius = 0.0531
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_300kl"]
+radius = 0.047
+height = 0.28
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_ffn5a"]
+radius = 0.058
+height = 0.116
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_40lny"]
+inner_radius = 0.05336
+outer_radius = 0.06844
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wumf1"]
+radius = 0.04
+height = 0.26
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_85yaf"]
+radius = 0.048
+height = 0.096
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_f03h6"]
+inner_radius = 0.04416
+outer_radius = 0.05664
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_s8kb4"]
+radius = 0.062
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tkd43"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_tc6pa"]
+radius = 0.08184
+height = 0.16368
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereMesh" id="SphereMesh_nd764"]
+radius = 0.046
+height = 0.092
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xqchl"]
+radius = 0.08
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w808k"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_50p75"]
+radius = 0.1056
+height = 0.2112
+radial_segments = 18
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y0n2h"]
+albedo_color = Color(0.82, 0.662, 0.462, 1)
+roughness = 0.66
+rim_enabled = true
+rim = 0.35
+rim_tint = 0.45
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_piumd"]
+radius = 0.038
+height = 0.121655
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_p0jr1"]
+radius = 0.045
+height = 0.09
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_vagyj"]
+inner_radius = 0.0414
+outer_radius = 0.0531
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5uysw"]
+radius = 0.047
+height = 0.28
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_fbtmg"]
+radius = 0.058
+height = 0.116
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_ldxvh"]
+inner_radius = 0.05336
+outer_radius = 0.06844
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wkx8m"]
+radius = 0.04
+height = 0.26
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_4jhmg"]
+radius = 0.048
+height = 0.096
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_dpym4"]
+inner_radius = 0.04416
+outer_radius = 0.05664
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_iaea1"]
+radius = 0.062
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0wuld"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_7l45y"]
+radius = 0.08184
+height = 0.16368
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereMesh" id="SphereMesh_svhk7"]
+radius = 0.046
+height = 0.092
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ycuy7"]
+radius = 0.08
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_okx4x"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_e6a7c"]
+radius = 0.1056
+height = 0.2112
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_aachh"]
+radius = 0.062
+height = 0.44
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_j6gmy"]
+radius = 0.065
+height = 0.13
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_2g3kw"]
+inner_radius = 0.0598
+outer_radius = 0.0767
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5627l"]
+radius = 0.052
+height = 0.44
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_olllk"]
+radius = 0.052
+height = 0.104
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_nvw1f"]
+inner_radius = 0.04784
+outer_radius = 0.06136
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_c0864"]
+radius = 0.072
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d5rmk"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_at78u"]
+radius = 0.09504
+height = 0.19008
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_d8it1"]
+radius = 0.04
+height = 0.143178
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rov2d"]
+radius = 0.09
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_474vp"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_he032"]
+radius = 0.1188
+height = 0.2376
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereMesh" id="SphereMesh_panb0"]
+radius = 0.038
+height = 0.076
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_hrnc5"]
+radius = 0.062
+height = 0.44
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_isqlj"]
+radius = 0.065
+height = 0.13
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_c0jmm"]
+inner_radius = 0.0598
+outer_radius = 0.0767
+rings = 20
+ring_segments = 8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_tcjxx"]
+radius = 0.052
+height = 0.44
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_akwmy"]
+radius = 0.052
+height = 0.104
+radial_segments = 18
+rings = 10
+
+[sub_resource type="TorusMesh" id="TorusMesh_c2y8q"]
+inner_radius = 0.04784
+outer_radius = 0.06136
+rings = 20
+ring_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_up7u7"]
+radius = 0.072
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fh5py"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_a50vb"]
+radius = 0.09504
+height = 0.19008
+radial_segments = 18
+rings = 10
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xmy6m"]
+radius = 0.04
+height = 0.143178
+radial_segments = 16
+rings = 6
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_uo332"]
+radius = 0.09
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vsiob"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.35, 0.85, 1, 0.45)
+
+[sub_resource type="SphereMesh" id="SphereMesh_5xu6e"]
+radius = 0.1188
+height = 0.2376
+radial_segments = 18
+rings = 10
+
+[sub_resource type="SphereMesh" id="SphereMesh_1negy"]
+radius = 0.038
+height = 0.076
+radial_segments = 18
+rings = 10
+
+[node name="PuppetModel" type="Node3D"]
+
+[node name="Skeleton" type="Skeleton3D" parent="."]
+bones/0/name = "Hips"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+bones/0/enabled = true
+bones/0/position = Vector3(0, 0, 0)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/scale = Vector3(1, 1, 1)
+bones/1/name = "Spine"
+bones/1/parent = 0
+bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+bones/1/enabled = true
+bones/1/position = Vector3(0, 0, 0)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
+bones/1/scale = Vector3(1, 1, 1)
+bones/2/name = "Chest"
+bones/2/parent = 1
+bones/2/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+bones/2/enabled = true
+bones/2/position = Vector3(0, 0, 0)
+bones/2/rotation = Quaternion(0, 0, 0, 1)
+bones/2/scale = Vector3(1, 1, 1)
+bones/3/name = "Neck"
+bones/3/parent = 2
+bones/3/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+bones/3/enabled = true
+bones/3/position = Vector3(0, 0, 0)
+bones/3/rotation = Quaternion(0, 0, 0, 1)
+bones/3/scale = Vector3(1, 1, 1)
+bones/4/name = "Head"
+bones/4/parent = 3
+bones/4/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+bones/4/enabled = true
+bones/4/position = Vector3(0, 0, 0)
+bones/4/rotation = Quaternion(0, 0, 0, 1)
+bones/4/scale = Vector3(1, 1, 1)
+bones/5/name = "L_Clavicle"
+bones/5/parent = 2
+bones/5/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06, 0.14, 0)
+bones/5/enabled = true
+bones/5/position = Vector3(0, 0, 0)
+bones/5/rotation = Quaternion(0, 0, 0, 1)
+bones/5/scale = Vector3(1, 1, 1)
+bones/6/name = "L_UpperArm"
+bones/6/parent = 5
+bones/6/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.02, 0)
+bones/6/enabled = true
+bones/6/position = Vector3(0, 0, 0)
+bones/6/rotation = Quaternion(0, 0, 0, 1)
+bones/6/scale = Vector3(1, 1, 1)
+bones/7/name = "L_LowerArm"
+bones/7/parent = 6
+bones/7/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28, 0)
+bones/7/enabled = true
+bones/7/position = Vector3(0, 0, 0)
+bones/7/rotation = Quaternion(0, 0, 0, 1)
+bones/7/scale = Vector3(1, 1, 1)
+bones/8/name = "L_Hand"
+bones/8/parent = 7
+bones/8/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.26, 0)
+bones/8/enabled = true
+bones/8/position = Vector3(0, 0, 0)
+bones/8/rotation = Quaternion(0, 0, 0, 1)
+bones/8/scale = Vector3(1, 1, 1)
+bones/9/name = "R_Clavicle"
+bones/9/parent = 2
+bones/9/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.14, 0)
+bones/9/enabled = true
+bones/9/position = Vector3(0, 0, 0)
+bones/9/rotation = Quaternion(0, 0, 0, 1)
+bones/9/scale = Vector3(1, 1, 1)
+bones/10/name = "R_UpperArm"
+bones/10/parent = 9
+bones/10/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0.02, 0)
+bones/10/enabled = true
+bones/10/position = Vector3(0, 0, 0)
+bones/10/rotation = Quaternion(0, 0, 0, 1)
+bones/10/scale = Vector3(1, 1, 1)
+bones/11/name = "R_LowerArm"
+bones/11/parent = 10
+bones/11/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28, 0)
+bones/11/enabled = true
+bones/11/position = Vector3(0, 0, 0)
+bones/11/rotation = Quaternion(0, 0, 0, 1)
+bones/11/scale = Vector3(1, 1, 1)
+bones/12/name = "R_Hand"
+bones/12/parent = 11
+bones/12/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.26, 0)
+bones/12/enabled = true
+bones/12/position = Vector3(0, 0, 0)
+bones/12/rotation = Quaternion(0, 0, 0, 1)
+bones/12/scale = Vector3(1, 1, 1)
+bones/13/name = "L_UpperLeg"
+bones/13/parent = 0
+bones/13/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, -0.06, 0)
+bones/13/enabled = true
+bones/13/position = Vector3(0, 0, 0)
+bones/13/rotation = Quaternion(0, 0, 0, 1)
+bones/13/scale = Vector3(1, 1, 1)
+bones/14/name = "L_LowerLeg"
+bones/14/parent = 13
+bones/14/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44, 0)
+bones/14/enabled = true
+bones/14/position = Vector3(0, 0, 0)
+bones/14/rotation = Quaternion(0, 0, 0, 1)
+bones/14/scale = Vector3(1, 1, 1)
+bones/15/name = "L_Foot"
+bones/15/parent = 14
+bones/15/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44, 0)
+bones/15/enabled = true
+bones/15/position = Vector3(0, 0, 0)
+bones/15/rotation = Quaternion(0, 0, 0, 1)
+bones/15/scale = Vector3(1, 1, 1)
+bones/16/name = "L_Toes"
+bones/16/parent = 15
+bones/16/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.06, -0.13)
+bones/16/enabled = true
+bones/16/position = Vector3(0, 0, 0)
+bones/16/rotation = Quaternion(0, 0, 0, 1)
+bones/16/scale = Vector3(1, 1, 1)
+bones/17/name = "R_UpperLeg"
+bones/17/parent = 0
+bones/17/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, -0.06, 0)
+bones/17/enabled = true
+bones/17/position = Vector3(0, 0, 0)
+bones/17/rotation = Quaternion(0, 0, 0, 1)
+bones/17/scale = Vector3(1, 1, 1)
+bones/18/name = "R_LowerLeg"
+bones/18/parent = 17
+bones/18/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44, 0)
+bones/18/enabled = true
+bones/18/position = Vector3(0, 0, 0)
+bones/18/rotation = Quaternion(0, 0, 0, 1)
+bones/18/scale = Vector3(1, 1, 1)
+bones/19/name = "R_Foot"
+bones/19/parent = 18
+bones/19/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44, 0)
+bones/19/enabled = true
+bones/19/position = Vector3(0, 0, 0)
+bones/19/rotation = Quaternion(0, 0, 0, 1)
+bones/19/scale = Vector3(1, 1, 1)
+bones/20/name = "R_Toes"
+bones/20/parent = 19
+bones/20/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.06, -0.13)
+bones/20/enabled = true
+bones/20/position = Vector3(0, 0, 0)
+bones/20/rotation = Quaternion(0, 0, 0, 1)
+bones/20/scale = Vector3(1, 1, 1)
+
+[node name="Att_Hips" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "Hips"
+
+[node name="@MeshInstance3D@2" type="MeshInstance3D" parent="Skeleton/Att_Hips"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+material_override = SubResource("StandardMaterial3D_dj84x")
+mesh = SubResource("CapsuleMesh_a3kic")
+
+[node name="@MeshInstance3D@3" type="MeshInstance3D" parent="Skeleton/Att_Hips"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_hkl4n")
+
+[node name="@MeshInstance3D@4" type="MeshInstance3D" parent="Skeleton/Att_Hips"]
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_k0igy")
+
+[node name="Att_Spine" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "Spine"
+
+[node name="@MeshInstance3D@5" type="MeshInstance3D" parent="Skeleton/Att_Spine"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0)
+material_override = SubResource("StandardMaterial3D_dj84x")
+mesh = SubResource("CapsuleMesh_leg83")
+
+[node name="Handle_Spine" type="Area3D" parent="Skeleton/Att_Spine"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "Spine"
+radius = 0.1
+
+[node name="@CollisionShape3D@59" type="CollisionShape3D" parent="Skeleton/Att_Spine/Handle_Spine"]
+shape = SubResource("SphereShape3D_o2hjc")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_Spine/Handle_Spine"]
+visible = false
+material_override = SubResource("StandardMaterial3D_qo1i4")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_ohwhe")
+
+[node name="Att_Chest" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "Chest"
+
+[node name="@MeshInstance3D@6" type="MeshInstance3D" parent="Skeleton/Att_Chest"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+material_override = SubResource("StandardMaterial3D_dj84x")
+mesh = SubResource("CapsuleMesh_h7u8s")
+
+[node name="@MeshInstance3D@7" type="MeshInstance3D" parent="Skeleton/Att_Chest"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_gtc4i")
+
+[node name="@MeshInstance3D@8" type="MeshInstance3D" parent="Skeleton/Att_Chest"]
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_tx3tq")
+
+[node name="Handle_Chest" type="Area3D" parent="Skeleton/Att_Chest"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "Chest"
+radius = 0.11
+
+[node name="@CollisionShape3D@58" type="CollisionShape3D" parent="Skeleton/Att_Chest/Handle_Chest"]
+shape = SubResource("SphereShape3D_utn5a")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_Chest/Handle_Chest"]
+visible = false
+material_override = SubResource("StandardMaterial3D_daek1")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_2yyms")
+
+[node name="Att_Neck" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "Neck"
+
+[node name="@MeshInstance3D@9" type="MeshInstance3D" parent="Skeleton/Att_Neck"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+material_override = SubResource("StandardMaterial3D_dj84x")
+mesh = SubResource("CapsuleMesh_hoxqc")
+
+[node name="@MeshInstance3D@10" type="MeshInstance3D" parent="Skeleton/Att_Neck"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_6tmaj")
+
+[node name="@MeshInstance3D@11" type="MeshInstance3D" parent="Skeleton/Att_Neck"]
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_d701v")
+
+[node name="Att_Head" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "Head"
+
+[node name="@MeshInstance3D@12" type="MeshInstance3D" parent="Skeleton/Att_Head"]
+transform = Transform3D(1, 0, 0, 0, 1.06, 0, 0, 0, 1, 0, 0.078, 0)
+material_override = SubResource("StandardMaterial3D_dj84x")
+mesh = SubResource("SphereMesh_fisbh")
+
+[node name="@MeshInstance3D@13" type="MeshInstance3D" parent="Skeleton/Att_Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.014, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_llfug")
+
+[node name="Handle_Head" type="Area3D" parent="Skeleton/Att_Head"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "Head"
+radius = 0.105
+
+[node name="@CollisionShape3D@60" type="CollisionShape3D" parent="Skeleton/Att_Head/Handle_Head"]
+shape = SubResource("SphereShape3D_rb0b3")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_Head/Handle_Head"]
+visible = false
+material_override = SubResource("StandardMaterial3D_4royj")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_i3sp6")
+
+[node name="Att_L_Clavicle" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_Clavicle"
+
+[node name="@MeshInstance3D@14" type="MeshInstance3D" parent="Skeleton/Att_L_Clavicle"]
+transform = Transform3D(0.164399, -0.986394, 0, 0.986394, 0.164399, 0, 0, 0, 1, -0.06, 0.00999999, 0)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_qbrw3")
+
+[node name="@MeshInstance3D@15" type="MeshInstance3D" parent="Skeleton/Att_L_Clavicle"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_3ldgb")
+
+[node name="@MeshInstance3D@16" type="MeshInstance3D" parent="Skeleton/Att_L_Clavicle"]
+transform = Transform3D(0.164399, -0.986394, 0, 0.986394, 0.164399, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_wdrxi")
+
+[node name="Att_L_UpperArm" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_UpperArm"
+
+[node name="@MeshInstance3D@17" type="MeshInstance3D" parent="Skeleton/Att_L_UpperArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.14, 0)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_300kl")
+
+[node name="@MeshInstance3D@18" type="MeshInstance3D" parent="Skeleton/Att_L_UpperArm"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_ffn5a")
+
+[node name="@MeshInstance3D@19" type="MeshInstance3D" parent="Skeleton/Att_L_UpperArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_40lny")
+
+[node name="Att_L_LowerArm" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_LowerArm"
+
+[node name="@MeshInstance3D@20" type="MeshInstance3D" parent="Skeleton/Att_L_LowerArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.13, 0)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_wumf1")
+
+[node name="@MeshInstance3D@21" type="MeshInstance3D" parent="Skeleton/Att_L_LowerArm"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_85yaf")
+
+[node name="@MeshInstance3D@22" type="MeshInstance3D" parent="Skeleton/Att_L_LowerArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_f03h6")
+
+[node name="Handle_L_LowerArm" type="Area3D" parent="Skeleton/Att_L_LowerArm"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "L_LowerArm"
+radius = 0.062
+
+[node name="@CollisionShape3D@54" type="CollisionShape3D" parent="Skeleton/Att_L_LowerArm/Handle_L_LowerArm"]
+shape = SubResource("SphereShape3D_s8kb4")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_L_LowerArm/Handle_L_LowerArm"]
+visible = false
+material_override = SubResource("StandardMaterial3D_tkd43")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_tc6pa")
+
+[node name="Att_L_Hand" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_Hand"
+
+[node name="@MeshInstance3D@23" type="MeshInstance3D" parent="Skeleton/Att_L_Hand"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_nd764")
+
+[node name="Handle_L_Hand" type="Area3D" parent="Skeleton/Att_L_Hand"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "L_Hand"
+radius = 0.08
+
+[node name="@CollisionShape3D@50" type="CollisionShape3D" parent="Skeleton/Att_L_Hand/Handle_L_Hand"]
+shape = SubResource("SphereShape3D_xqchl")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_L_Hand/Handle_L_Hand"]
+visible = false
+material_override = SubResource("StandardMaterial3D_w808k")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_50p75")
+
+[node name="Att_R_Clavicle" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_Clavicle"
+
+[node name="@MeshInstance3D@24" type="MeshInstance3D" parent="Skeleton/Att_R_Clavicle"]
+transform = Transform3D(0.164399, 0.986394, 0, -0.986394, 0.164399, 0, 0, 0, 1, 0.06, 0.00999999, 0)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_piumd")
+
+[node name="@MeshInstance3D@25" type="MeshInstance3D" parent="Skeleton/Att_R_Clavicle"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_p0jr1")
+
+[node name="@MeshInstance3D@26" type="MeshInstance3D" parent="Skeleton/Att_R_Clavicle"]
+transform = Transform3D(0.164399, 0.986394, 0, -0.986394, 0.164399, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_vagyj")
+
+[node name="Att_R_UpperArm" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_UpperArm"
+
+[node name="@MeshInstance3D@27" type="MeshInstance3D" parent="Skeleton/Att_R_UpperArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.14, 0)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_5uysw")
+
+[node name="@MeshInstance3D@28" type="MeshInstance3D" parent="Skeleton/Att_R_UpperArm"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_fbtmg")
+
+[node name="@MeshInstance3D@29" type="MeshInstance3D" parent="Skeleton/Att_R_UpperArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_ldxvh")
+
+[node name="Att_R_LowerArm" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_LowerArm"
+
+[node name="@MeshInstance3D@30" type="MeshInstance3D" parent="Skeleton/Att_R_LowerArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.13, 0)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_wkx8m")
+
+[node name="@MeshInstance3D@31" type="MeshInstance3D" parent="Skeleton/Att_R_LowerArm"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_4jhmg")
+
+[node name="@MeshInstance3D@32" type="MeshInstance3D" parent="Skeleton/Att_R_LowerArm"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_dpym4")
+
+[node name="Handle_R_LowerArm" type="Area3D" parent="Skeleton/Att_R_LowerArm"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "R_LowerArm"
+radius = 0.062
+
+[node name="@CollisionShape3D@55" type="CollisionShape3D" parent="Skeleton/Att_R_LowerArm/Handle_R_LowerArm"]
+shape = SubResource("SphereShape3D_iaea1")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_R_LowerArm/Handle_R_LowerArm"]
+visible = false
+material_override = SubResource("StandardMaterial3D_0wuld")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7l45y")
+
+[node name="Att_R_Hand" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_Hand"
+
+[node name="@MeshInstance3D@33" type="MeshInstance3D" parent="Skeleton/Att_R_Hand"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_svhk7")
+
+[node name="Handle_R_Hand" type="Area3D" parent="Skeleton/Att_R_Hand"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "R_Hand"
+radius = 0.08
+
+[node name="@CollisionShape3D@51" type="CollisionShape3D" parent="Skeleton/Att_R_Hand/Handle_R_Hand"]
+shape = SubResource("SphereShape3D_ycuy7")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_R_Hand/Handle_R_Hand"]
+visible = false
+material_override = SubResource("StandardMaterial3D_okx4x")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_e6a7c")
+
+[node name="Att_L_UpperLeg" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_UpperLeg"
+
+[node name="@MeshInstance3D@34" type="MeshInstance3D" parent="Skeleton/Att_L_UpperLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.22, 0)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_aachh")
+
+[node name="@MeshInstance3D@35" type="MeshInstance3D" parent="Skeleton/Att_L_UpperLeg"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_j6gmy")
+
+[node name="@MeshInstance3D@36" type="MeshInstance3D" parent="Skeleton/Att_L_UpperLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_2g3kw")
+
+[node name="Att_L_LowerLeg" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_LowerLeg"
+
+[node name="@MeshInstance3D@37" type="MeshInstance3D" parent="Skeleton/Att_L_LowerLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.22, 0)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_5627l")
+
+[node name="@MeshInstance3D@38" type="MeshInstance3D" parent="Skeleton/Att_L_LowerLeg"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_olllk")
+
+[node name="@MeshInstance3D@39" type="MeshInstance3D" parent="Skeleton/Att_L_LowerLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_nvw1f")
+
+[node name="Handle_L_LowerLeg" type="Area3D" parent="Skeleton/Att_L_LowerLeg"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "L_LowerLeg"
+radius = 0.072
+
+[node name="@CollisionShape3D@56" type="CollisionShape3D" parent="Skeleton/Att_L_LowerLeg/Handle_L_LowerLeg"]
+shape = SubResource("SphereShape3D_c0864")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_L_LowerLeg/Handle_L_LowerLeg"]
+visible = false
+material_override = SubResource("StandardMaterial3D_d5rmk")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_at78u")
+
+[node name="Att_L_Foot" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_Foot"
+
+[node name="@MeshInstance3D@40" type="MeshInstance3D" parent="Skeleton/Att_L_Foot"]
+transform = Transform3D(1, 0, 0, 0, -0.419058, 0.907959, 0, -0.907959, -0.419058, 0, -0.03, -0.065)
+material_override = SubResource("StandardMaterial3D_wkahc")
+mesh = SubResource("CapsuleMesh_d8it1")
+
+[node name="Handle_L_Foot" type="Area3D" parent="Skeleton/Att_L_Foot"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "L_Foot"
+radius = 0.09
+
+[node name="@CollisionShape3D@52" type="CollisionShape3D" parent="Skeleton/Att_L_Foot/Handle_L_Foot"]
+shape = SubResource("SphereShape3D_rov2d")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_L_Foot/Handle_L_Foot"]
+visible = false
+material_override = SubResource("StandardMaterial3D_474vp")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_he032")
+
+[node name="Att_L_Toes" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "L_Toes"
+
+[node name="@MeshInstance3D@41" type="MeshInstance3D" parent="Skeleton/Att_L_Toes"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_panb0")
+
+[node name="Att_R_UpperLeg" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_UpperLeg"
+
+[node name="@MeshInstance3D@42" type="MeshInstance3D" parent="Skeleton/Att_R_UpperLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.22, 0)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_hrnc5")
+
+[node name="@MeshInstance3D@43" type="MeshInstance3D" parent="Skeleton/Att_R_UpperLeg"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_isqlj")
+
+[node name="@MeshInstance3D@44" type="MeshInstance3D" parent="Skeleton/Att_R_UpperLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_c0jmm")
+
+[node name="Att_R_LowerLeg" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_LowerLeg"
+
+[node name="@MeshInstance3D@45" type="MeshInstance3D" parent="Skeleton/Att_R_LowerLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, -0.22, 0)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_tcjxx")
+
+[node name="@MeshInstance3D@46" type="MeshInstance3D" parent="Skeleton/Att_R_LowerLeg"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_akwmy")
+
+[node name="@MeshInstance3D@47" type="MeshInstance3D" parent="Skeleton/Att_R_LowerLeg"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_sxyqg")
+mesh = SubResource("TorusMesh_c2y8q")
+
+[node name="Handle_R_LowerLeg" type="Area3D" parent="Skeleton/Att_R_LowerLeg"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "R_LowerLeg"
+radius = 0.072
+
+[node name="@CollisionShape3D@57" type="CollisionShape3D" parent="Skeleton/Att_R_LowerLeg/Handle_R_LowerLeg"]
+shape = SubResource("SphereShape3D_up7u7")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_R_LowerLeg/Handle_R_LowerLeg"]
+visible = false
+material_override = SubResource("StandardMaterial3D_fh5py")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_a50vb")
+
+[node name="Att_R_Foot" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_Foot"
+
+[node name="@MeshInstance3D@48" type="MeshInstance3D" parent="Skeleton/Att_R_Foot"]
+transform = Transform3D(1, 0, 0, 0, -0.419058, 0.907959, 0, -0.907959, -0.419058, 0, -0.03, -0.065)
+material_override = SubResource("StandardMaterial3D_y0n2h")
+mesh = SubResource("CapsuleMesh_xmy6m")
+
+[node name="Handle_R_Foot" type="Area3D" parent="Skeleton/Att_R_Foot"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_5fipv")
+bone_name = "R_Foot"
+radius = 0.09
+
+[node name="@CollisionShape3D@53" type="CollisionShape3D" parent="Skeleton/Att_R_Foot/Handle_R_Foot"]
+shape = SubResource("SphereShape3D_uo332")
+
+[node name="Ring" type="MeshInstance3D" parent="Skeleton/Att_R_Foot/Handle_R_Foot"]
+visible = false
+material_override = SubResource("StandardMaterial3D_vsiob")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_5xu6e")
+
+[node name="Att_R_Toes" type="BoneAttachment3D" parent="Skeleton"]
+bone_name = "R_Toes"
+
+[node name="@MeshInstance3D@49" type="MeshInstance3D" parent="Skeleton/Att_R_Toes"]
+material_override = SubResource("StandardMaterial3D_ubf37")
+mesh = SubResource("SphereMesh_1negy")

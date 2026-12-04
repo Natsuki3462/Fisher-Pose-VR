@@ -1,0 +1,38 @@
+; Godot 4.4 工程配置 —— VR 木偶摆姿台
+; 只用内置 OpenXR，不依赖任何插件
+
+config_version=5
+
+[application]
+
+config/name="VR Puppet Pose Studio"
+config/description="PCVR 抓取式人形木偶摆姿 + 姿势 JSON 导出（供 Fisher Pose 使用）"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/vsync/vsync_mode=0
+
+[physics]
+
+common/physics_ticks_per_second=90
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=1
+environment/defaults/default_clear_color=Color(0.08, 0.09, 0.11, 1)
+
+[xr]
+
+openxr/enabled=true
+openxr/form_factor=0
+openxr/view_configuration=1
+openxr/reference_space=1
+openxr/startup_alert=false
+openxr/environment_blend_mode=0
+openxr/default_action_map="res://openxr_action_map.tres"
+shaders/enabled=true

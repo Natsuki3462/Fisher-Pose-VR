@@ -1,0 +1,18 @@
+* text=auto
+
+# GBK 编码的批处理脚本 —— 必须按字节原样保存，
+# 一旦被当成文本转换行尾或编码，双击就会乱码 / 报错
+*.bat -text
+*.ps1 -text
+
+# 源码与文档统一 LF
+*.gd    text eol=lf
+*.tscn  text eol=lf
+*.tres  text eol=lf
+*.godot text eol=lf
+*.json  text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.cfg   text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
